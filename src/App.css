@@ -45,3 +45,88 @@
   padding: 1rem;
   text-align: left;
 }
+
+.select-count-controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.select-count-input {
+  width: 120px;
+  padding: 6px;
+}
+
+.p-datatable-tbody > tr {
+  cursor: pointer;
+}
+
+.selected-row {
+  background-color: #e6f7ff !important;
+}
+
+.header-popover-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 2px 6px;
+}
+
+.popover-content {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.custom-popover {
+  z-index: 9999 !important;
+  padding: 0.5rem;
+}
+
+.custom-popover .p-overlaypanel-close {
+  color: #222;
+  background: rgba(0,0,0,0.04);
+  width: 20px;
+  height: 20px;
+  line-height: 18px;
+  border-radius: 50%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+  top: 6px;
+  right: 6px;
+}
+
+.custom-popover .p-overlaypanel-close .p-overlaypanel-close-icon {
+  font-size: 12px;
+}
+
+.custom-popover .p-button {
+  margin-left: 0.25rem;
+}
+
+.title-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.selection-header span.spacer {
+  width: 1rem;
+  display: inline-block;
+}
+
+.p-datatable-thead > tr > th .selection-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px; /* small padding so it sits tight */
+}
+
+.p-datatable-thead > tr > th .header-popover-button {
+  padding: 2px 4px;
+  border-radius: 6px;
+}
